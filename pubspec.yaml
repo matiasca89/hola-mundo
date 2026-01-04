@@ -1,0 +1,69 @@
+name: expense_tracker
+description: A modern expense tracking app with analytics and multi-currency support
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+
+  # Firebase
+  firebase_core: ^2.24.2
+  firebase_auth: ^4.15.3
+  cloud_firestore: ^4.13.6
+  firebase_storage: ^11.5.6
+
+  # State Management
+  provider: ^6.1.1
+
+  # UI Components
+  cupertino_icons: ^1.0.6
+  google_fonts: ^6.1.0
+  flutter_svg: ^2.0.9
+
+  # Charts
+  fl_chart: ^0.65.0
+
+  # Internationalization
+  intl: ^0.18.1
+
+  # Local Storage
+  shared_preferences: ^2.2.2
+
+  # Export
+  pdf: ^3.10.7
+  csv: ^5.1.1
+  path_provider: ^2.1.1
+
+  # Notifications
+  flutter_local_notifications: ^16.3.0
+  timezone: ^0.9.2
+
+  # Date Picker
+  table_calendar: ^3.0.9
+
+  # Currency
+  currency_picker: ^2.0.20
+
+  # Icons
+  font_awesome_flutter: ^10.6.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.1
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/
+    - assets/icons/
+
+  # Internationalization
+  generate: true
